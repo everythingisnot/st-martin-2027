@@ -1,8 +1,8 @@
 /* Keeps the guide working without internet. Pages: try the network first (so updates show up),
    fall back to the saved copy after 4 seconds or when offline. Fonts: saved copy first. */
-const V = "stm27-2026-11-15c";
+const V = "stm27-2026-12-01a";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png",
-  "img/gcbc-hero.jpg", "img/gcbc-hotel.jpg", "img/gcbc-beach.jpg", "img/gcbc-deck.jpg", "img/gcbc-pool.jpg", "img/boat.webp"];
+  "img/gcbc-hero.jpg", "img/gcbc-hotel.jpg", "img/gcbc-beach.jpg", "img/gcbc-deck.jpg", "img/gcbc-pool.jpg", "img/boat.webp", "img/gigsky-letter.jpg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
